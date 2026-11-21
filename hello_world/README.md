@@ -409,3 +409,5 @@ After `Hello World`, good exercises include:
 6. Create a simple Linux network troubleshooting script.
 
 These exercises will gradually turn Bash from a basic scripting language into a useful **Linux system administration and networking tool**.
+
+Beyene Bekele
