@@ -271,3 +271,5 @@ Through this exercise, I practiced:
 * Running scripts from the terminal
 
 This is part of my **Linux/Bash learning journey**, building the scripting fundamentals needed for Linux administration, automation, and cybersecurity.
+
+Beyene Bekele 
